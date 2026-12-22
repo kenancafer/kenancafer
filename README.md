@@ -27,4 +27,4 @@ Ayrıntılar ve ekran görüntüleri: **[kenancafer.com](https://kenancafer.com)
 
 Frontend pozisyonlarına ve freelance web projelerine açığım.
 
-[Portfolyo](https://kenancafer.com) · [LinkedIn](https://www.linkedin.com/in/kenan-cafer-620551214/) · [kenancafer27@gmail.com](mailto:kenancafer27@gmail.com)
+[Portfolyo](https://kenancafer.com) · [LinkedIn](https://www.linkedin.com/in/kenancafer/) · [kenancafer27@gmail.com](mailto:kenancafer27@gmail.com)

@@ -8,7 +8,7 @@ Gerçek ihtiyaçlardan yola çıkıp çalışan web siteleri ve telefona uygun w
 
 | Proje | Ne yapıyor | Teknolojiler | Durum |
 | --- | --- | --- | --- |
-| **Pet Klinikum** | Veteriner kliniği sitesi ve kod yazmadan içerik güncellenen yönetim paneli | Next.js, TypeScript, Supabase | Yayına hazır |
+| [**Pet Klinikum**](https://github.com/kenancafer/petklinikum-web) | Veteriner kliniği sitesi ve kod yazmadan içerik güncellenen yönetim paneli | Next.js, TypeScript, Supabase | Yayına hazır |
 | [**Yachtnex**](https://www.yachtnex.com) | Müşteri projesi: 125 yatta arama, filtreleme ve sıralama | HTML, CSS, JavaScript | Canlıda |
 | **VetDoz** | Kedi ve köpekler için ilaç dozu hesaplama, 556 etken madde | HTML, CSS, JavaScript | Yayına hazırlanıyor |
 | [**E-Ticaret Arayüzü**](https://github.com/kenancafer/react-e-commerce) | 14 sayfalık mağaza arayüzü, REST API bağlantısı | React, TypeScript, Zustand, Tailwind CSS | Kod açık |
